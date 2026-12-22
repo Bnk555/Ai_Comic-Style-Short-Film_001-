@@ -7,6 +7,7 @@
 - `episodes/FileNN.md` เรื่องย่อหรือบันทึกการผลิตทีละตอน — ใช้ดึงไปทำตอนนั้น
 - `style/pulp-horror-1980s.txt` ประโยคสไตล์ภาพที่ใส่หน้าพรอมต์ทุกช็อต
 - `videos/` คลิปที่เสร็จแล้ว (บีบอัดสำหรับลิงก์)
+- ตารางคิวโพสต์ (Claude Sheet): https://claude.ai/artifact/Fc4ApYDhECJbeYNb4Ffmqr
 - `posts/queue.md` คิวโพสต์ + ลิงก์วิดีโอ/ภาพ · `posts/captions.md` แคปชันภาพ 5 ภาพและวิดีโอพร้อมแฮชแท็ก
 
 ## สถานะ
